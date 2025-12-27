@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Personal Profile</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>FILL YOUR PROFILE INFORMATION</h1>
+        <form action="ProfileServlet" method="POST" enctype="multipart/form-data">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="studentId">Student ID:</label>
+            <input type="text" id="studentId" name="studentId" required>
+
+            <label for="program">Program:</label>
+            <input type="text" id="program" name="program" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="hobbies">Hobbies:</label>
+            <input type="text" id="hobbies" name="hobbies">
+
+            <label for="introduction">Short Introduction:</label>
+            <textarea id="introduction" name="introduction" rows="4"></textarea>
+
+            <label for="profileImage">Profile Picture:</label>
+            <input type="file" id="profileImage" name="profileImage" accept="image/*">
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+</body>
+</html>
